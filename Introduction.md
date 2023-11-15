@@ -3,9 +3,14 @@ SimMobility preday is an open-source, multi-scale simulator designed for the cre
 
 The integration of the two simulators is crucial to achieving equilibrium between supply and demand. Therefore, a demand and supply rebalancing process was implemented. Network performance, represented by travel times from the supply simulator (Aimsun Next), is fed back to the demand simulator (SimMobility preday) to update agents' knowledge, facilitating a day-to-day learning process. This iterative cycle persisted until the travel times between successive iterations became negligible.
 
-*more information on simmobility repository :*<br>
+
+*more information about SimMobility on simmobility repository :*
 *https://github.com/smart-fm/simmobility-prod*
 
+*more information about Aimsun Next on Aimsun website:*
+*https://www.aimsun.com/*
+
+To accomplish this, we have developed essential system components that, once individually prepared, can be seamlessly executed together in a loop within the Ubuntu terminal. 
 
 
 
