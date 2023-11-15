@@ -6,3 +6,10 @@ for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobil
 ```
 
 The execution code functions as a loop of commands, where each command starts once the preceding one concludes. To effectively implement the configuration, it is essential to customize each sub-command by specifying the file locations on your computer, including those associated with various scripts executed in this loop. For your convenience, the commands are categorized as follows:
+
+* simmobility running
+* configuration
+* aimsun running
+* Data Base update
+
+## simmobility running
