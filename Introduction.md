@@ -17,7 +17,6 @@ To accomplish this, we have developed essential system components that, once ind
 (comments order on ubuntu terminal loop)
 
 
-
 *  [Initiating the configuration process](Initiating-the-configuration-process)
 *  [Environmental model](Initiating-the-configuration-process)
 *  [AV controller inputs and outputs](Initiating-the-configuration-process)
