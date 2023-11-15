@@ -1,3 +1,4 @@
+[Getting-Started](Getting-Started)
 
 
 **1. The prime code from ubuntu terminal is (for iteration 1 to 40)  :**
