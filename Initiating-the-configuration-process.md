@@ -37,4 +37,4 @@ To navigate to the `Basic` sub-folder and read the `XML` file, use the following
 cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/simulation2017_new_lua.xml data/simrun_MidTerm2017_new_lua.xml
 ```
 
-Note that on your computer, you should adjust the folder paths to match the relevant locations for your system!
+Note that on your computer, you should adjust the folder/files paths/names to match the relevant locations for your system!
