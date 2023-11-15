@@ -21,3 +21,9 @@ for i in {1..40}; do
 ; done
 ```
 This template ensures that all commands inside it will execute for the range from `i=1` to `i=40` or any other specified number of iterations. Commands are predominantly separated by `&&` a syntax in the Ubuntu terminal that indicates 'start the command after the previous one is executed. This establishes an iterative process, executing functions sequentially throughout all iterations.
+
+So, for example, to launch code that prints each iteration number, it appears as follows:
+
+```ruby
+for i in {1..40}; do cd  &&  echo "iteration" $i ; done
+```
