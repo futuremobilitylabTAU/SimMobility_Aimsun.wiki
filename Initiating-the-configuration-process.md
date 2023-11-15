@@ -20,3 +20,4 @@ for i in {1..40}; do
 """Some Ubuntu terminal Commands"""
 ; done
 ```
+This template ensures that all commands inside it will execute for the range from `i=1` to `i=40` or any other specified number of iterations.
