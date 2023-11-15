@@ -31,3 +31,10 @@ for i in {1..40}; do cd  &&  echo "iteration" $i ; done
 The SimMobility demand simulator is run from the simulator's installation folder, specifically within a subfolder named `Basic`. It functions by invoking two `XML` files responsible for database configuration and simulation settings. For a deeper understanding of how the SimMobility demand simulator activated, please visit:  [Step by step guide to run SimMobilityMT
 ](https://github.com/smart-fm/simmobility-prod/wiki/Step-by-step-guide-to-run-SimMobilityMT#step-3-running-simulation)
 
+To navigate to the `Basic` sub-folder and read the `XML` file, use the following command:
+
+```ruby
+cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/simulation2017_new_lua.xml data/simrun_MidTerm2017_new_lua.xml
+```
+
+Note that on your computer, you should adjust the folder paths to match the relevant locations for your system!
