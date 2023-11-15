@@ -38,3 +38,10 @@ cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/sim
 ```
 
 __Note that on your computer, you should adjust the folder/files paths/names to match the relevant locations for your system!__
+
+As per the provided instructions, the command to activate SimMobility 40 times will appear as follows:
+
+
+```ruby
+for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/simulation2017_new_lua.xml data/simrun_MidTerm2017_new_lua.xml ; done
+```
