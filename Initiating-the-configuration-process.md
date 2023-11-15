@@ -28,6 +28,6 @@ So, for example, to launch code that prints each iteration number, it appears as
 for i in {1..40}; do cd  &&  echo "iteration" $i ; done
 ```
 
-The SimMobility demand simulator is run from the simulator's installation folder, specifically within a subfolder named `Basic`. It functions by invoking two `XML` files responsible for database configuration and simulation settings. For a deeper understanding of how the SimMobility demand simulator activated,<br> please visit:[Step by step guide to run SimMobilityMT
+The SimMobility demand simulator is run from the simulator's installation folder, specifically within a subfolder named `Basic`. It functions by invoking two `XML` files responsible for database configuration and simulation settings. For a deeper understanding of how the SimMobility demand simulator activated,<br> please visit:  [Step by step guide to run SimMobilityMT
 ](https://github.com/smart-fm/simmobility-prod/wiki/Step-by-step-guide-to-run-SimMobilityMT#step-3-running-simulation)
 
