@@ -58,4 +58,8 @@ In Ubuntu he `mkdir -p` command is used to create a directory (folder) and its p
 ```ruby
  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp
 ```
-<a href="https://ibb.co/3kkJRQM"><img src="https://i.ibb.co/sttBWz6/3.png" alt="3" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>wat picture</a><br />
+
+<img src="[https://ik.imagekit.io/ikmedia/women-dress-2.jpg](https://imgbb.com/"><img src="https://i.ibb.co/sttBWz6/3.png)" 
+     width="450" 
+     height="300" />
+     
