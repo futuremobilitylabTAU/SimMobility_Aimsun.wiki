@@ -77,7 +77,8 @@ result_folder_file=result_folder+'/Demand/das_%s'%i_prime
 ```
 Next, reference the population table. This script utilizes the table to assess the percentage of individuals commuting to permanent jobs versus those who do not. The population table corresponds to the one present in the demand simulator database.
 
-The population table utilized pertains to Tel Aviv in 2040. For further details, refer to: 
+The population table utilized pertains to Tel Aviv in 2040. For further details, refer to:
+<br>
 <a href="https://doi.org/10.5281/zenodo.10142242"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10142242.svg" alt="DOI"></a>
 
 
