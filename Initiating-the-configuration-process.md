@@ -114,4 +114,4 @@ In our study, we employed diffrent numbering for regions in the demand simulator
 python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i
 ```
 
-[`simo_taz_change.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_taz_change.py) Read the activity schedule and the zone key table, then proceed to update the zones in the activity schedule
+[`simo_taz_change.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_taz_change.py) read the activity schedule and the zone key table, then proceed to update the zones in the activity schedule
