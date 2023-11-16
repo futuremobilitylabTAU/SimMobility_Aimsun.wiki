@@ -68,3 +68,37 @@ We proceed by copying the simulator folder results to the demand folder of the c
 ```ruby
 cp /home/yedidya/simmobility/dev/Basic/activity_schedule /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/das_"$i" &&  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_outputs.py $i;   
 ```
+
+```ruby
+result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%i_prime
+result_folder_file=result_folder+'/Demand/das_%s'%i_prime
+```
+
+```ruby
+ind = pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/table_individual_by_id_for_preday_25.csv",  usecols=fields)
+```
+
+```ruby
+pop = 3468004
+total_pop = 3468004
+popratio = round(total_pop/pop)
+```
+
+```ruby
+result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s/Demand'%i_prime
+byMode.to_csv(result_folder+'/byMode.csv')
+(imd.size()*popratio).to_frame().to_csv(result_folder+'/imd.csv')
+(d * popratio).to_frame().to_csv(result_folder+'/TMx.csv')
+(ToursType*popratio).to_csv(result_folder+'/NTx.csv')
+(TourTypeProp).to_frame().to_csv(result_folder+'/DPT.csv')
+(stopTypeProp).to_frame().to_csv(result_folder+'/DPS.csv')
+```
+
+
+```ruby
+result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s/Supply'%i_prime
+for_aimsun=pd.DataFrame(data={'iteration':[i_prime]})
+for_aimsun.to_csv(result_folder+'/for_aimsun')
+```
+
+
