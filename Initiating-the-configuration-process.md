@@ -126,5 +126,12 @@ python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/
 key=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/key.csv'
 key = pd.read_csv(key)
 ```
+The Aimsun Next road network is represented in .ang format files. Before each simulation run, each iteration of this network is duplicated from the simulation folder to the supply folder.
+
+```ruby
+cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/model.ang /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang
+```
+
+It's crucial to emphasize that in this road network, the External ID of the centroids should match those in the updated activity file.
 
 
