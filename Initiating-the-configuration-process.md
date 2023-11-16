@@ -155,11 +155,26 @@ The script consists of two parts: the main `Before-Run-Script.py` script and oth
 
 In the `Before-Run-Script.py` file, it is necessary to modify certain paths to match your specific locations. Initially, the script sets the location for `SortyByMode_12_12_22.py`
 
-
-
 ```ruby
-   sys.path.append('/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script')
+    sys.path.append('/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script')
     import SortyByMode_12_12_22
 ```
 
+```ruby
+    start_time=0 ### 0=6.25 1=6.75 , 2=7.25...............
+    end_time=10
+```
 
+```ruby
+    path=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%(i_prime)
+    path_file=path+'/Demand/das_taz_%s'%(i_prime)
+    das=pd.read_csv(path_file,header='infer')
+```
+
+```ruby
+   centroid_id=pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script/Id.csv",header='infer')
+```
+
+```ruby
+    mode_loop=['Car']
+```
