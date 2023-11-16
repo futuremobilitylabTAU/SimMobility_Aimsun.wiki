@@ -1,23 +1,29 @@
 
-<img src="[https://ik.imagekit.io/ikmedia/women-dress-2.jpg](https://imgbb.com/"><img src="https://i.ibb.co/hZLYjgc/2.png)" 
-     width="150" 
-     height="150" />
-     
-# simmobility aimsun 
+SimMobility preday is an open-source, multi-scale simulator designed for the creation and evaluation of mobility portfolios through demand generation. It encompasses a multitude of sub-models to interactively simulate behaviors within an urban system, ultimately generating Daily Activity Schedules for each individual in the population. A meso simulation of the road network is conducted using Aimsun Next, a dynamic traffic simulator.
+
+The integration of the two simulators is crucial to achieving equilibrium between supply and demand. Therefore, a demand and supply rebalancing process was implemented. Network performance, represented by travel times from the supply simulator (Aimsun Next), is fed back to the demand simulator (SimMobility preday) to update agents' knowledge, facilitating a day-to-day learning process. This iterative cycle persisted until the travel times between successive iterations became negligible.
 
 
-*This repository houses extensive data facilitating the smooth integration between two simulators: SimMobility  preday demand simulation and Aimsun Next for supply (road network) simulation. This repository incorporates a recommended configuration for a mesoscopic emission model customized to the environmental conditions of the State of Israel. The model is derived from AIMSUN NEXT simulation results. Lastly, this package encompasses configuration files and result analyses for an AMOD service operator. The operator derives its demand from SimMobility preday and operates on AIMSUN RIDE API supply.*
-<br><br>
+*more information about SimMobility on simmobility repository :*
+*https://github.com/smart-fm/simmobility-prod*
 
-<a href="https://ibb.co/vC5b8b9"><img src="https://i.ibb.co/mrsm7mp/Whats-App-Image-2023-11-15-at-09-52-21-eaf3dae6.jpg" alt="Whats-App-Image-2023-11-15-at-09-52-21-eaf3dae6" border="0"></a>
+*more information about Aimsun Next on Aimsun website:*
+*https://www.aimsun.com/*
+
+To accomplish this, we have developed essential system components that, once individually prepared, can be seamlessly executed together in a loop within the Ubuntu terminal. 
+
+<a href="https://ibb.co/3YhD8kf"><img src="https://i.ibb.co/mFzLYSv/Screenshot-2023-11-15-155924.png" alt="Screenshot-2023-11-15-155924" border="0"></a>
+
+(commends order on ubuntu terminal loop)
+
+
+*  [Initiating the configuration process](Initiating-the-configuration-process)
+*  [Environmental model](Initiating-the-configuration-process)
+*  [AV controller inputs and outputs](Initiating-the-configuration-process)
 
 
 
-*is crucial to bear in mind that the requirements of each study vary, and so do the input files. Additionally, developing a road network necessitates thorough preliminary work. Hence, we encourage you to utilize this information, consider the provided codes as broad guidelines to inform your research, and feel free to make adjustments based on your specific requirements.*
-*For any questions that may arise during the integration of these simulators, you or your team can always reach out to us via the following email:  <a href = "mailto: futuremobilitylabtau@gmail.com
-">futuremobilitylabtau@gmail.com</a>*
 
 
-*Visit us at:*<br>
-*https://www.ariel.ac.il/wp/future-mobility-lab/*
+
 
