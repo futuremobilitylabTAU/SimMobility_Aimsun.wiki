@@ -142,7 +142,7 @@ To initiate a simulation of the road network, one needs to navigate out of the c
 cd &&  cd "/home/yedidya/Aimsun_Next_22"
 ```
 
-Subsequently, the activation command for the simulator is composed, encompassing the path to the documentation file, the road network file, and the republication number in the model being activated. For additional details, please refer to:[Command Line Options](https://docs.aimsun.com/next/23.0.0/UsersManual/CommandLine.html#aconsole-exit-codes)
+Subsequently, the activation command for the simulator is composed, encompassing the path to the documentation file, the road network file, and the republication number in the model being activated. For additional details, please refer to:[Command Line Options](https://docs.aimsun.com/next/23.0.0/UsersManual/CommandLine.html#command-line-options)
 
 ```ruby
 ./aconsole -v --log --log_file "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/log_iteraration_"$i"" --project "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang" --command execute --target 18393713
