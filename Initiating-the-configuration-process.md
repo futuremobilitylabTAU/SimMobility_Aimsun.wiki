@@ -152,3 +152,14 @@ Before beginning the simulation, it is crucial to address some key points. First
 
 
 The script consists of two parts: the main `Before-Run-Script.py` script and other [`SortyByMode_12_12_22.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Aimsun_Script/SortyByMode_12_12_22.py) script, which houses a function that takes time and mode of travel as inputs and generates a matrix for the main code.
+
+In the `Before-Run-Script.py` file, it is necessary to modify certain paths to match your specific locations. Initially, the script sets the location for `SortyByMode_12_12_22.py`
+
+
+
+```ruby
+   sys.path.append('/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script')
+    import SortyByMode_12_12_22
+```
+
+
