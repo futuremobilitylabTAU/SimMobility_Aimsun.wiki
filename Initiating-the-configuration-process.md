@@ -107,3 +107,8 @@ for_aimsun=pd.DataFrame(data={'iteration':[i_prime]})
 for_aimsun.to_csv(result_folder+'/for_aimsun')
 ```
 `simo_outputs.py` and all other scripts necessitate the installation of external libraries, such as `pandas`, `numpy`, and `sys`.
+
+
+```ruby
+python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i
+```
