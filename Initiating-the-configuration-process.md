@@ -176,6 +176,7 @@ the [`centroid id`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/b
 ```ruby
    centroid_id=pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script/Id.csv",header='infer')
 ```
+Ultimately, you must specify the types of vehicles for which you intend to generate a matrix. While this list isn't limited to a single transport mode, it is possible to create matrices for multiple transport modes simultaneously. However, it is essential to ensure that all selected transport modes are configured in the Aimsun project settings.
 
 ```ruby
     mode_loop=['Car']
