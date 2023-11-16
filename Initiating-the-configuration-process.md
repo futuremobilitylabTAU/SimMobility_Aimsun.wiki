@@ -50,6 +50,8 @@ for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobil
 
 The subsequent task involves establishing an iteration-specific folder configuration within the simulation. This configuration includes three distinct folders: 'demand,' housing the outcomes of demand simulations; 'supply,' containing the results of road network simulations; and 'temp,' located in the main folder. The 'temp' folder serves as a conduit for forwarding and downloading tables to and from the database of the demand simulator.
 
+In Ubuntu he `mkdir -p` command is used to create a directory (folder) and its parent directories if they do not already exist. The -p option ensures that the entire directory path is created, including any necessary parent directories.
+
 ```ruby
  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp
 ```
