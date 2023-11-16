@@ -136,3 +136,14 @@ It's crucial to emphasize that in this road network, the External ID of the cent
 
 ## aimsun running
 
+To initiate a simulation of the road network, one needs to navigate out of the current terminal location and enter the installation folder of the Aimsun simulator on the computer.
+
+```ruby
+cd &&  cd "/home/yedidya/Aimsun_Next_22"
+```
+
+Subsequently, the activation command for the simulator is composed, encompassing the path to the documentation file, the road network file, and the republication number in the model being activated.
+
+```ruby
+./aconsole -v --log --log_file "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/log_iteraration_"$i"" --project "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang" --command execute --target 18393713
+```
