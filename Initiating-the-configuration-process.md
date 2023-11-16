@@ -165,12 +165,13 @@ Following that, the script configures the simulation time. Here, 0 corresponds t
     start_time=0 ### 0=6.25 1=6.75 , 2=7.25...............
     end_time=10
 ```
-
+Of course, you need to define the location where the activity file is located, that is, the demand folder of the current iteration
 ```ruby
     path=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%(i_prime)
     path_file=path+'/Demand/das_taz_%s'%(i_prime)
     das=pd.read_csv(path_file,header='infer')
 ```
+the [`centroid id`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/id.csv) table contains another one-to-one key, linking the external ID of centroids to the unique Aimsun ID of the centroids. This is essential for generating the OD matrix. You can create a table with similar information either through scripting or by using the view option in the Aimsun GUI.
 
 ```ruby
    centroid_id=pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script/Id.csv",header='infer')
