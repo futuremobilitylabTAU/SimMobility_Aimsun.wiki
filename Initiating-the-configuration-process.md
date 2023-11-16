@@ -159,6 +159,7 @@ In the `Before-Run-Script.py` file, it is necessary to modify certain paths to m
     sys.path.append('/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Aimsun_Script')
     import SortyByMode_12_12_22
 ```
+Following that, the script configures the simulation time. Here, 0 corresponds to the time interval representing 6:00-6:30 in the morning, denoted as "6.25" in the activity file. Similarly, 1 corresponds to the time interval representing 6:30-7:00 in the morning, represented as "6.75". For instance, a simulation spanning from 6 am to 11 am is defined by a start time of 0 and an end time of 10.
 
 ```ruby
     start_time=0 ### 0=6.25 1=6.75 , 2=7.25...............
