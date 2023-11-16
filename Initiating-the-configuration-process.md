@@ -69,10 +69,13 @@ We proceed by copying the simulator folder results to the demand folder of the c
 cp /home/yedidya/simmobility/dev/Basic/activity_schedule /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/das_"$i" &&  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_outputs.py $i;   
 ```
 
+In `simo_outputs.py`, it's necessary to redirect file paths at multiple locations. Initially, the first path needs to be directed towards the activities file located in the demand folder.
+
 ```ruby
 result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%i_prime
 result_folder_file=result_folder+'/Demand/das_%s'%i_prime
 ```
+Next, reference the population table. This script utilizes the table to assess the percentage of individuals commuting to permanent jobs versus those who do not. The population table corresponds to the one present in the demand simulator database.
 
 ```ruby
 ind = pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/table_individual_by_id_for_preday_25.csv",  usecols=fields)
