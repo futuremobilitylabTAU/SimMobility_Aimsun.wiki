@@ -87,6 +87,7 @@ pop = 3468004
 total_pop = 3468004
 popratio = round(total_pop/pop)
 ```
+Naturally, it is imperative to save the results in the demand folder. This practice facilitates a thorough examination of the investigations conducted in each iteration for every model.
 
 ```ruby
 result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s/Demand'%i_prime
@@ -98,11 +99,11 @@ byMode.to_csv(result_folder+'/byMode.csv')
 (stopTypeProp).to_frame().to_csv(result_folder+'/DPS.csv')
 ```
 
+Additionally, we store the iteration number in a table within the supply folder. Subsequently, this table is read by the supply simulator to ascertain the ongoing number of runs.
 
 ```ruby
 result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s/Supply'%i_prime
 for_aimsun=pd.DataFrame(data={'iteration':[i_prime]})
 for_aimsun.to_csv(result_folder+'/for_aimsun')
 ```
-
-
+`simo_outputs.py` and all other scripts necessitate the installation of external libraries, such as `pandas`, `numpy`, and `sys`.
