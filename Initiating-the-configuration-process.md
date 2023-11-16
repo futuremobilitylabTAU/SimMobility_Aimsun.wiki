@@ -77,6 +77,7 @@ result_folder_file=result_folder+'/Demand/das_%s'%i_prime
 ```
 Next, reference the population table. This script utilizes the table to assess the percentage of individuals commuting to permanent jobs versus those who do not. The population table corresponds to the one present in the demand simulator database.
 
+
 ```ruby
 ind = pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/table_individual_by_id_for_preday_25.csv",  usecols=fields)
 ```
