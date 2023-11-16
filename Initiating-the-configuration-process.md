@@ -108,7 +108,10 @@ for_aimsun.to_csv(result_folder+'/for_aimsun')
 ```
 `simo_outputs.py` and all other scripts necessitate the installation of external libraries, such as `pandas`, `numpy`, and `sys`.
 
+In our study, we employed diffrent numbering for regions in the demand simulator and centroids in the supply simulator. These areas share a one-to-one correspondence. Consequently, to align the demand generated in the demand simulator with the traveling demand in the supply simulator, the areas must be converted to those in the supply simulator. If your areas are already same numbered in the two simulator, this script is unnecessary.
 
 ```ruby
 python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i
 ```
+
+[`simo_taz_change.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_taz_change.py) Read the activity schedule and the zone key table, then proceed to update the zones in the activity schedule
