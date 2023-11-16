@@ -81,7 +81,7 @@ Next, reference the population table. This script utilizes the table to assess t
 ```ruby
 ind = pd.read_csv(r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/table_individual_by_id_for_preday_25.csv",  usecols=fields)
 ```
-
+At times, users may opt for a partial run, such as on a sample of 1000 randomly selected individuals from the population, and then extrapolate the results to reflect the entire population. This approach is primarily used for calibration and rapid testing of code modifications. Consequently, it is essential to input the total population figure from the database. Conversely, the number of individuals assigned to the simulated sample must also be specified. During a full run, these two figures are equal.
 ```ruby
 pop = 3468004
 total_pop = 3468004
