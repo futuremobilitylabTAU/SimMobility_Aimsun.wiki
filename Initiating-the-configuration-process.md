@@ -63,7 +63,7 @@ In Ubuntu he `mkdir -p` command is used to create a directory (folder) and its p
      width="450" 
      height="300" />
 
-We proceed by copying the simulator folder results to the demand folder of the current iteration using the `cp` command. To analyze expenditures, we've developed a [`simo_outputs.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_outputs.py) script  that categorizes activities based on the distinct models defining `preday` simulation (refer to the link). The resulting information is stored as `CSV` files in the demand folder. However, for the script to function correctly, it's essential to adjust the paths for the input and output files within the script.
+We proceed by copying the simulator folder results to the demand folder of the current iteration using the `cp` command. To analyze expenditures, we've developed a [`simo_outputs.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_outputs.py) script  that categorizes activities based on the distinct models defining `preday` simulation (refer to the [link](https://github.com/smart-fm/simmobility-prod/wiki/PreDay). The resulting information is stored as `CSV` files in the demand folder. However, for the script to function correctly, it's essential to adjust the paths for the input and output files within the script.
   
 ```ruby
 cp /home/yedidya/simmobility/dev/Basic/activity_schedule /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/das_"$i" &&  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_outputs.py $i;   
