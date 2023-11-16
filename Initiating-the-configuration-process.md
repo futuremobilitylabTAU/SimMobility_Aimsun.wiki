@@ -47,3 +47,5 @@ for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobil
 ```
 
 ## configuration
+
+The subsequent task involves establishing an iteration-specific folder configuration within the simulation. This configuration includes three distinct folders: 'demand,' housing the outcomes of demand simulations; 'supply,' containing the results of road network simulations; and 'temp,' located in the main folder. The 'temp' folder serves as a conduit for forwarding and downloading tables to and from the database of the demand simulator.
