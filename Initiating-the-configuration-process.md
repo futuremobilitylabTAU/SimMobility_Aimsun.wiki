@@ -147,3 +147,8 @@ Subsequently, the activation command for the simulator is composed, encompassing
 ```ruby
 ./aconsole -v --log --log_file "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/log_iteraration_"$i"" --project "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang" --command execute --target 18393713
 ```
+
+Before beginning the simulation, it is crucial to address some key points. Firstly, there's a [`Before-Run-Script.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Aimsun_Script/Before-Run-Script.py) script responsible for extracting demand from the  activities file and translating it into O-D matrices within the road network model. This script is located inside the `.ang` file in the designated section. 
+
+
+For a visual guide and further details, please refer to the accompanying image and read in () 
