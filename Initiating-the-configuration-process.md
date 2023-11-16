@@ -120,4 +120,11 @@ In our study, we employed diffrent numbering for regions in the demand simulator
 python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i
 ```
 
-[`simo_taz_change.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_taz_change.py) read the activity schedule and the zone key table, then proceed to update the zones in the activity schedule
+[`simo_taz_change.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_taz_change.py) read the activity schedule and the zone key table, then proceed to update the zones in the activity schedule. At both the beginning and end of the `simo_taz_change.py` sctipt, it's crucial to update the path to the activities file. This ensures the code can read and subsequently replace the existing file. Additionally, specify the path to the table serving as a one-to-one mapping between regions in the demand simulator and centroids in the supply simulator.
+
+```ruby
+key=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/key.csv'
+key = pd.read_csv(key)
+```
+
+
