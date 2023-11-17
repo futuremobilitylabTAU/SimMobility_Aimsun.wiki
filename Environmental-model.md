@@ -1,3 +1,2 @@
+The Environmental model described in [Implications of de-carbonization policies using an innovative urban transport simulator](https://www.sciencedirect.com/science/article/pii/S1361920923001517?ref=pdf_download&fr=RR-2&rr=82778d06be93e3d7). Utilize HBEFA emission factors specifically tailored for Israel and the local vehicle fleet distribution to estimate CO2, NOx, NMVOC, PM2.5, and fuel consumption in each road section. The model is sensitive to road conditions, ensuring a more precise analysis.
 
-
-https://doi.org/10.1016/j.trd.2023.103754
