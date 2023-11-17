@@ -219,7 +219,7 @@ Next, we analyze the simulation results, compare them to the preceding iteration
 ```ruby
  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/aimso-outputs.py $i 
 ```
-Every Aimsun run has the ability to generate a file saved with the `.sqlite` extension. For effective information analysis, it is essential to configure the model to produce this file. In the `scenario` settings, specific options must be selected to ensure that this file includes `vehicle trajectory`. The table utilized by this script is named `MEVEHTRAJECTORY`, constructed during the mesoscopic run to capture vehicle routes between each origin-destination pair. This approach facilitates a thorough analysis, enabling updates to the cost table. For further details, refer to [OutputDatabaseDefinition](https://docs.aimsun.com/next/22.0.1/UsersManual/OutputDatabaseDefinition.html)
+Every Aimsun run has the ability to generate a file saved with the `.sqlite` extension. For effective information analysis, it is essential to configure the model to produce this file. In the `scenario` settings, specific options must be selected to ensure that this file includes `vehicle trajectory`. The table utilized by this script is named `MEVEHTRAJECTORY`, constructed during the mesoscopic run to capture vehicle routes between each origin-destination pair. This approach facilitates a thorough analysis, enabling updates to the cost table. For further details, refer to [OutputDatabaseDefinition](https://docs.aimsun.com/next/22.0.1/UsersManual/OutputDatabaseDefinition.html) and [Global Trajectories](https://docs.aimsun.com/next/22.0.1/UsersManual/StatisticalSimulationResults.html#global-trajectories)
 
 
 ```ruby
