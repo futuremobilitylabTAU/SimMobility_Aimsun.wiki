@@ -1,1 +1,7 @@
-..
+Simmobility operates as a loop, individually tailoring its processes to each person within the synthetic population. It create a daily activity log per person, which we then translate into travel patterns, encompassing both car usage and other modes of transportation. For a detailed overview of the table structure, please refer to [Population on Simmobility](https://github.com/smart-fm/simmobility-prod/wiki/Population)
+
+During this laboratory research, we compiled two demographic profiles for the Tel Aviv metropolis - one corresponding to the base year 2017 and the other looking forward to 2040  . The latter was built based on various forecasts provided by the Israeli government.
+
+
+
+<a href="https://doi.org/10.5281/zenodo.10142242"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10142242.svg" alt="DOI"></a>
