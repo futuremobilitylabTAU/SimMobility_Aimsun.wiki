@@ -2,6 +2,10 @@ Simmobility operates as a loop, individually tailoring its processes to each per
 
 During this laboratory research, we compiled two demographic profiles for the Tel Aviv metropolis - one corresponding to the base year 2017 and the other looking forward to 2040  . The latter was built based on various forecasts provided by the Israeli government.
 
+2017 Synthetic Population
 
+<a href="https://doi.org/10.5281/zenodo.10148337"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10148337.svg" alt="DOI"></a>
+
+2040 Synthetic Population
 
 <a href="https://doi.org/10.5281/zenodo.10142242"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10142242.svg" alt="DOI"></a>
