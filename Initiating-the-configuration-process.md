@@ -247,7 +247,7 @@ We upload the updated `demand.learned_amcosts` using the `SQL COPY` command
 ```ruby
 sudo -i -u postgres psql tel_aviv_1 -c "COPY demand.learned_amcosts FROM '/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/learned_amcosts.csv' DELIMITER ',' CSV HEADER ;"
 ```
-
+The loop is now closed; you can execute the model and analyze the outcomes.
 
 
 
