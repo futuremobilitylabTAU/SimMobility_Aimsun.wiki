@@ -214,12 +214,12 @@ Following that, we transfer the table to the demand folder. This indirect downlo
 ```ruby
 cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/prev_learned_amcosts.csv /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/prev_learned_amcosts_"$i".csv
 ```
-Next, we analyze the simulation results, compare them to the preceding iteration recently retrieved from the database, and construct a new table that must be uploaded back into the database. All of these processes are executed within the `aimso-outputs.py` script.
+Next, we analyze the simulation results, compare them to the preceding iteration recently retrieved from the database, and construct a new table that must be uploaded back into the database. All of these processes are executed within the `aimso-outputs.py` script. 
 
 ```ruby
  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/aimso-outputs.py $i 
 ```
-
+Every Aimsun run has the ability to generate a file saved with the `.sqlite` extension. For effective information analysis, it is essential to configure the model to produce this file. In the `scenario` settings, specific options must be selected to ensure that this file includes `vehicle trajectory`. The table utilized by this script is named `MEVEHTRAJECTORY`, constructed during the mesoscopic run to capture vehicle routes between each origin-destination pair. This approach facilitates a thorough analysis, enabling updates to the cost table. For further details, refer to [OutputDatabaseDefinition](https://docs.aimsun.com/next/22.0.1/UsersManual/OutputDatabaseDefinition.html)
 
 
 ```ruby
