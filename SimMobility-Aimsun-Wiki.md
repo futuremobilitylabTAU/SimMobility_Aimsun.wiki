@@ -20,7 +20,7 @@ To accomplish this, we have developed essential system components that, once ind
 
 *  [Initiating the configuration process](Initiating-the-configuration-process)
 
-*  [Environmental model](Initiating-the-configuration-process)
+*  [Environmental model](Environmental-model)
 
 
 *  [AV controller inputs and outputs](Initiating-the-configuration-process)
