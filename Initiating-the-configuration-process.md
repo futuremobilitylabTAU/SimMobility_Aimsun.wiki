@@ -193,3 +193,10 @@ This script not needed for manual editing of file paths. However, it's important
     das_filter=das_filter[das_filter['prev_stop_zone_new']!=das_filter['stop_zone_new']]
 
 ```
+
+Ultimately, executing SimMobility 40 times, followed by running Aimsun another 40 times, can be accomplished with the following command. It's important to note that this step comes after aligning the script responsible for matrix creation within the Aimsun model as `pre-run` script of the experiment.
+
+
+```ruby
+for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/simulation2017_new_lua.xml data/simrun_MidTerm2017_new_lua.xml &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp &&  cp /home/yedidya/simmobility/dev/Basic/activity_schedule /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/das_"$i" &&  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_outputs.py $i;  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i &&  cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/model.ang /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang &&  cd &&  cd "/home/yedidya/Aimsun_Next_22" &&  ./aconsole -v --log --log_file "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/log_iteraration_"$i"" --project "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang" --command execute --target 18393713 ; done
+```
