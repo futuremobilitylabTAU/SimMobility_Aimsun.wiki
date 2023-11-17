@@ -187,4 +187,9 @@ This script not needed for manual editing of file paths. However, it's important
 ```ruby
     das=das[das['prev_stop_zone'].isin([41,42,43])==False]
     das=das[das['stop_zone'].isin([41,42,43])==False]
+
+    .
+    .
+    das_filter=das_filter[das_filter['prev_stop_zone_new']!=das_filter['stop_zone_new']]
+
 ```
