@@ -229,9 +229,24 @@ key=r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Fu
 result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%i_prime
 ```
 
-The code will establish a linear regression for travel times between each origin and destination in the current iteration compared to the previous one. Additionally, it will calculate the average travel time in two versions: one considering all regions with updated travel times, and the second considering all nodes (ozers) present in the model. These results will be saved in the supply folder
+The code will establish a linear regression for travel times between each origin and destination in the current iteration compared to the previous one. Additionally, it will calculate the average travel time in two versions: one considering all regions with updated travel times, and the second considering all regions present in the model. These results will be saved in the supply folder
 
+To upload the recently generated table, we duplicate the file into the temp folder.
 
+```ruby
+cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/am_from_sim_"$i".csv /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/learned_amcosts.csv
+```
+
+We remove the previous `demand.learned_amcosts` using the `SQL DELETE` command.
+
+```ruby
+  sudo -i -u postgres psql tel_aviv_1 -c " DELETE FROM demand.learned_amcosts" 
+```
+We upload the updated `demand.learned_amcosts` using the `SQL COPY` command
+
+```ruby
+sudo -i -u postgres psql tel_aviv_1 -c "COPY demand.learned_amcosts FROM '/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/learned_amcosts.csv' DELIMITER ',' CSV HEADER ;"
+```
 
 
 
