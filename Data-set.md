@@ -9,3 +9,9 @@ During this laboratory research, we compiled two demographic profiles for the Te
 2040 Synthetic Population
 
 <a href="https://doi.org/10.5281/zenodo.10142242"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10142242.svg" alt="DOI"></a>
+
+This database countain the activities conducted in the Tel Aviv metropolis on a typical day in 2017 and 2040 that formed from Simmobility simulation
+
+Daily Activity Schedule Tel Aviv 2017 
+
+<a href="https://doi.org/10.5281/zenodo.10148424"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10148424.svg" alt="DOI"></a>
