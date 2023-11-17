@@ -201,3 +201,50 @@ Ultimately, executing SimMobility 40 times, followed by running Aimsun another 4
 for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobility/dev/Basic" &&  Release/SimMobility_Medium data/simulation2017_new_lua.xml data/simrun_MidTerm2017_new_lua.xml &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp &&  cp /home/yedidya/simmobility/dev/Basic/activity_schedule /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/das_"$i" &&  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_outputs.py $i;  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/simo_taz_change.py $i &&  cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/model.ang /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang &&  cd &&  cd "/home/yedidya/Aimsun_Next_22" &&  ./aconsole -v --log --log_file "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/log_iteraration_"$i"" --project "/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply/iteration_"$i".ang" --command execute --target 18393713 ; done
 ```
 ## data base update
+
+The final step of the loop involves retrieving the existing  cost table from the database, analyzing the outcomes of the road network simulation to determine updated times, and subsequently revising the  cost table accordingly. Finally, the updated timetable is uploaded back to the database in preparation for the next iteration. In the context of this study, the simulation was specifically conducted for morning hours, resulting in updates only to the AM (morning) cost table `demand.learned_amcosts` . To extend the time updates to simulations during other hours, the script `aimso-outputs.py` needs to be appropriately expanded
+
+```ruby
+cd &&  sudo -i -u postgres psql tel_aviv_1 -c "COPY demand.learned_amcosts TO '/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/prev_learned_amcosts.csv' CSV HEADER ESCAPE '''';"
+```
+
+
+```ruby
+cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/prev_learned_amcosts.csv /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/prev_learned_amcosts_"$i".csv
+```
+
+```ruby
+ python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/aimso-outputs.py $i 
+```
+
+
+
+```ruby
+key=r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/id.csv"
+
+result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%i_prime
+path_database=result_folder+'/Supply/iteration_%s.sqlite'%i_prime
+
+
+path_am=result_folder+'/Demand/prev_learned_amcosts_%s.csv'%(i_prime)
+path_new_am=result_folder+'/Demand/am_from_sim_%s.csv'%i_prime
+```
+
+
+```ruby
+fig4.savefig(result_folder+'/Supply/regresion.png',dpi=500)
+.
+.
+res_old.to_csv(result_folder+'/Supply/all_data_time_mean.csv')
+.
+.
+res_old.to_csv(result_folder+'/Supply/new_data_time_mean.csv')
+.
+.
+res_newdata.to_csv(result_folder+'/Supply/new_data_mean.csv')
+```
+
+
+
+
+
