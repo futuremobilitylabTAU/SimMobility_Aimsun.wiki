@@ -221,31 +221,16 @@ Next, we analyze the simulation results, compare them to the preceding iteration
 ```
 Every Aimsun run has the ability to generate a file saved with the `.sqlite` extension. For effective information analysis, it is essential to configure the model to produce this file. In the `scenario` settings, specific options must be selected to ensure that this file includes `vehicle trajectory`. The table utilized by this script is named `MEVEHTRAJECTORY`, constructed during the mesoscopic run to capture vehicle routes between each origin-destination pair. This approach facilitates a thorough analysis, enabling updates to the cost table. For further details, refer to [OutputDatabaseDefinition](https://docs.aimsun.com/next/22.0.1/UsersManual/OutputDatabaseDefinition.html) and [Global Trajectories](https://docs.aimsun.com/next/22.0.1/UsersManual/StatisticalSimulationResults.html#global-trajectories)
 
+We need to establish file paths for the simulation tables and the key table linking centroids in the supply  demand simulator to  the demand simulator zones:
 
 ```ruby
 key=r"/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/id.csv"
 
 result_folder=r'/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/%s'%i_prime
-path_database=result_folder+'/Supply/iteration_%s.sqlite'%i_prime
-
-
-path_am=result_folder+'/Demand/prev_learned_amcosts_%s.csv'%(i_prime)
-path_new_am=result_folder+'/Demand/am_from_sim_%s.csv'%i_prime
 ```
 
+The code will establish a linear regression for travel times between each origin and destination in the current iteration compared to the previous one. Additionally, it will calculate the average travel time in two versions: one considering all regions with updated travel times, and the second considering all nodes (ozers) present in the model. These results will be saved in the supply folder
 
-```ruby
-fig4.savefig(result_folder+'/Supply/regresion.png',dpi=500)
-.
-.
-res_old.to_csv(result_folder+'/Supply/all_data_time_mean.csv')
-.
-.
-res_old.to_csv(result_folder+'/Supply/new_data_time_mean.csv')
-.
-.
-res_newdata.to_csv(result_folder+'/Supply/new_data_mean.csv')
-```
 
 
 
