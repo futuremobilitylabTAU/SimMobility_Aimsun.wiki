@@ -3,6 +3,27 @@ The Environmental model described in [Implications of de-carbonization policies 
 <img src="[](https://ibb.co/kKvLmCv"><img src="https://i.ibb.co/sjzTWYz/1-s2-0-S1361920923001517-gr1.jpg)" 
      width="550" 
      height="300" />
+
+1. Env_Load_Outputs.py:
+
+Loads data from an existing CSV file containing results from the environmental model.
+This script runs from Aimsun and requires active result republication (blue mark).
+The script needs the path to the result folder.
+
+2. Env_Model_Cars.py:
+
+Runs a new calculation of the environmental model and saves the results in a CSV file.
+This script runs from Aimsun and requires active republication (blue mark) after execution.
+The script needs the following:
+A. Path to the folder containing the 'function_car_linux.py' file.
+B. Folder to save the results.
+C. Number of intervals in the republication results
+.
+
+3. Function_car_linux.py:
+
+Contains a list of all methods measuring emissions for each road section.
+This file requires the path to the dataset tables, providing specific information about the required dataset."
      
 
 
