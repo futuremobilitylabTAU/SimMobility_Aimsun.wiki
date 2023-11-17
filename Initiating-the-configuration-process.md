@@ -202,16 +202,19 @@ for i in {1..40}; do cd  &&  echo "iteration" $i  &&  cd "/home/yedidya/simmobil
 ```
 ## data base update
 
-The final step of the loop involves retrieving the existing  cost table from the database, analyzing the outcomes of the road network simulation to determine updated times, and subsequently revising the  cost table accordingly. Finally, the updated timetable is uploaded back to the database in preparation for the next iteration. In the context of this study, the simulation was specifically conducted for morning hours, resulting in updates only to the AM (morning) cost table `demand.learned_amcosts` . To extend the time updates to simulations during other hours, the script `aimso-outputs.py` needs to be appropriately expanded
+The final step of the loop involves retrieving the existing  cost table from the database, analyzing the outcomes of the road network simulation to determine updated times, and subsequently revising the  cost table accordingly. Finally, the updated timetable is uploaded back to the database in preparation for the next iteration. In the context of this study, the simulation was specifically conducted for morning hours, resulting in updates only to the AM (morning) cost table `demand.learned_amcosts` . To extend the time updates to simulations during other hours, the script [`aimso-outputs.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/aimso-outputs.py#L16) needs to be appropriately expanded. 
+
+We employ `PostgreSQL` version 4 for our database named `Tel Aviv 1`. Hence, we initiate the download of the table to the `temp` folder using the `SQL COPY` command.
 
 ```ruby
 cd &&  sudo -i -u postgres psql tel_aviv_1 -c "COPY demand.learned_amcosts TO '/home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/prev_learned_amcosts.csv' CSV HEADER ESCAPE '''';"
 ```
-
+Following that, we transfer the table to the demand folder. This indirect download to the demand folder is employed to prevent potential file locking issues arising from access permissions on the computer
 
 ```ruby
 cp /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp/prev_learned_amcosts.csv /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand/prev_learned_amcosts_"$i".csv
 ```
+Next, we analyze the simulation results, compare them to the preceding iteration recently retrieved from the database, and construct a new table that must be uploaded back into the database. All of these processes are executed within the `aimso-outputs.py` script.
 
 ```ruby
  python3 /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/Scripts/aimso-outputs.py $i 
