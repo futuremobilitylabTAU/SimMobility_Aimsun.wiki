@@ -181,3 +181,10 @@ Ultimately, you must specify the types of vehicles for which you intend to gener
 ```ruby
     mode_loop=['Car']
 ```
+
+This script not needed for manual editing of file paths. However, it's important to highlight its specific purpose, which involves filtering non-essential trips from the activities file, followed by additional filtering based on transportation means and time to generate matrices. It's crucial to recognize that the definition of 'non-essential trips' may vary across studies. In this particular investigation, internal regional trips (within the same region) and trips outside the metropolis were excluded, as indicated in the following lines. It's worth noting that this filtering approach may not be suitable for other studies, and users are advised to replace it with a filter tailored to their specific needs.
+
+```ruby
+    das=das[das['prev_stop_zone'].isin([41,42,43])==False]
+    das=das[das['stop_zone'].isin([41,42,43])==False]
+```
