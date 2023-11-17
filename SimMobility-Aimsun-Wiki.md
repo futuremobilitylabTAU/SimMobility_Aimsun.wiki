@@ -16,6 +16,7 @@ To accomplish this, we have developed essential system components that, once ind
 
 (commends order on ubuntu terminal loop)
 
+### Contents
 
 *  [Initiating the configuration process](Initiating-the-configuration-process)
 
@@ -24,11 +25,7 @@ To accomplish this, we have developed essential system components that, once ind
 
 *  [AV controller inputs and outputs](Initiating-the-configuration-process)
 
-
-
-## Data sets
-
-As part of the research conducted at the Laboratory for Future Transportation, we have developed several databases that we are delighted to share with the research community. For more details, [Data set](Data-set)
+*  [Data set](Data-set)
 
 
 
