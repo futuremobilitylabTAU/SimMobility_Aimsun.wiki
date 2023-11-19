@@ -72,4 +72,9 @@ The model operates based on road type, speed limits, and traffic density, with a
 havy=12
 stop_and_go=30
 ```  
+Additionally, you need to specify the number of intervals per run, as mentioned previously.
+
+```ruby
+tp=19
+```  
 
