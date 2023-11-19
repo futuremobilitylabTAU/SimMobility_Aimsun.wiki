@@ -41,4 +41,4 @@ Another crucial aspect to specify in the script is the number of time intervals 
 ```ruby
 tp=19
 ```  
-
+Please be aware that the calculation will be applied to the run marked in blue, indicating its Active status.
