@@ -26,6 +26,14 @@ C. Number of intervals in the republication results
 
 Contains a list of all methods measuring emissions for each road section.
 This file requires the path to the dataset tables, providing specific information about the required dataset."
-     
 
+on [`Env_Model_Cars.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Environment%20Model/Env_Model_Cars.py) some configartion need to be made to the filder countain the `Function_car_linux.py` script. and for the filder you wont save the resilt inside.
 
+on [`Env_Model_Cars.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Environment%20Model/Env_Model_Cars.py) some configurations need to be adjusted for the folder containing the `Function_car_linux.py` script, and to model output folder.
+
+```ruby
+sys.path.append('/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing')
+result_folder=r'/home/yedidya/Dropbox/Aimsun -Cellular Assigment/Aimsun Model'
+
+import Founction_car_linux
+```  
