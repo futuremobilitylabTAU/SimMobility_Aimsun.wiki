@@ -66,3 +66,10 @@ path_nmvoc_ev=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_
 
 path_fc=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/FC_table.csv"
 ```  
+The model operates based on road type, speed limits, and traffic density, with all parameters obtained from the main script. Density plays a crucial role in determining road conditions, encompassing scenarios such as 'free flow,' 'stop and go flow,' and 'heavy flow.' You have the flexibility to modify the car density per kilometer of road, triggering the transition to the next state for the respective road segment.
+
+```ruby
+havy=12
+stop_and_go=30
+```  
+
