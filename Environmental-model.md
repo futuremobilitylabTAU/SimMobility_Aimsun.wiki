@@ -42,3 +42,27 @@ Another crucial aspect to specify in the script is the number of time intervals 
 tp=19
 ```  
 Please be aware that the calculation will be applied to the run marked in blue, indicating its Active status.
+
+on [`Function_car_linux.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Environment%20Model/Founction_car_linux.py) it is necessary to determine the different paths to the database containing the emission factors
+
+```ruby
+path_co2=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/CO_2_table.csv"
+
+
+path_nox=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/Nox_table.csv"
+
+
+path_pm=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/PM_table.csv"
+
+
+path_pm_shika=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/PM_Shika_table.csv"
+
+
+path_nmvoc=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/NMVOC_table.csv"
+
+
+path_nmvoc_ev=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/NMVOC_Ev_table.csv"
+
+
+path_fc=r"/home/yedidya/Dropbox/Working_Model_Aimsun_TLV/Paper_env/Script_confing/DataBase/FC_table.csv"
+```  
