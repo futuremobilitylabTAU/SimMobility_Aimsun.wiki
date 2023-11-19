@@ -36,3 +36,9 @@ result_folder=r'/home/yedidya/Dropbox/Aimsun -Cellular Assigment/Aimsun Model'
 
 import Founction_car_linux
 ```  
+Another crucial aspect to specify in the script is the number of time intervals within the AIMSUN model simulation. For instance, in a simulation that records results every fifteen minutes over the course of an hour, have four intervals.
+
+```ruby
+tp=19
+```  
+
