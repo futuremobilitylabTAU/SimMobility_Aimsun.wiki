@@ -43,3 +43,5 @@ das = das[das['prev_stop_zone'].isin([41,42,43])==False]
 ```
 
 The outcome is a ['requst_not_interial_section_cord_sample.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/requst_not_interial_section_cord_sample.json) JSON file ready to be utilized as input for AIMSUN RIDE.
+
+## fleet generation
