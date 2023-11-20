@@ -17,6 +17,9 @@ outputs_folder=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\am
 ```
 It is crucial to accurately define the experiment's time parameters, including the date and time, within the AIMUN NEXT script. The AIMSUN RIDE processes all requests based on their assigned travel times in the simulation. Any error in configuring the time may result in a simulation that fails to interpret requests accurately.
 
+the time interval representing 6:00-6:30, denoted as "6.25" in the activity file. Similarly the time interval representing 6:30-7:00 in the morning, represented as "6.75". 
+
+
 ```ruby
 simulation_year=2022
 simulation_mounth=5
