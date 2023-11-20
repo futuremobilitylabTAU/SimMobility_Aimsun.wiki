@@ -50,6 +50,10 @@ The second [`veh_fleet.py`](https://github.com/futuremobilitylabTAU/SimMobility_
 
 The script assigns each vehicle to a specific neighborhoods within a designated demand area and further refines its placement to a specific road segment within that area. [`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv)
 
+[`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv)
+
+[`taxi_statictic.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/taxi_statictic.csv)
+
 
 ```ruby
 ### Key from Trafic Zones to City 
@@ -60,10 +64,6 @@ taxi=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Israel\Simulationf
 
 ### Cordinant List on Road Section on the Supply Model by Trafic Zone
 path_centroid_circle=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Israel\SimulationforElectricEnergy\AMOD_from_taxi_simulation\DataBase Inputs\ket_cord_filterd.csv'
-
-[`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv)
-
-[`taxi_statictic.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/taxi_statictic.csv)
 
 ## Save the result Location
 outputs_folder=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Israel\SimulationforElectricEnergy\AMOD_from_taxi_simulation\veh_section_cord_2023.json'
