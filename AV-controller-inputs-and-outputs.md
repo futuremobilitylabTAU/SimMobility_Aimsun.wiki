@@ -78,6 +78,8 @@ operator_id="c6b8efd5-0c03-438c-9a54-a81096a6bf97"
 operator_name="DRT-Taxi operator"
 ```
 
+Vehicle types are specified in the road network file, and a distinct vehicle type must be defined for the autonomous vehicle (AV) service within that file. Furthermore, the corresponding Vehicle Type ID must be incorporated into the script.
+
 ```ruby
 aimsun_veh_number=18373060
 ```
