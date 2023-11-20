@@ -64,3 +64,30 @@ path_centroid_circle=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Is
 outputs_folder=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Israel\SimulationforElectricEnergy\AMOD_from_taxi_simulation\veh_section_cord_2023.json'
 
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+```ruby
+## Tel Aviv Mero -Area Towns
+list_of_cities=["OR YEHUDA","AZOR","ELISHAMA","BE'ER YA'AQOV","BET DAGAN","BENE BERAQ","BENE ATAROT","BAT YAM","GIV'AT SHEMU'EL","GIV'ATAYIM",'GANNE TIQWA',"HOD HASHARON","HERZLIYYA","HOLON","YAGEL","YEHUD","KEFAR SAVA","LOD","MAGSHIMIM","MISHMAR HASHIV'A","NES ZIYYONA","PETAH TIQWA","QIRYAT ONO","QIRYAT EQRON","RISHON LEZIYYON","REHOVOT","RAMLA","RAMAT GAN","RAMAT HASHARON","RA'ANNANA","TEL AVIV - YAFO"]
+```
+
+
+```ruby
+### JSON  Data for Aimsun Ride simulator
+operator_id="c6b8efd5-0c03-438c-9a54-a81096a6bf97"
+operator_name="DRT-Taxi operator"
+```
+
+```ruby
+aimsun_veh_number=18373060
+```
