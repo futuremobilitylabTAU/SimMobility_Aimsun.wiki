@@ -15,3 +15,16 @@ path_centroid_circle=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anly
 ## Save the result
 outputs_folder=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\amod_schedule\requst.json'
 ```
+It is crucial to accurately define the experiment's time parameters, including the date and time, within the AIMUN NEXT script. The AIMSUN RIDE processes all requests based on their assigned travel times in the simulation. Any error in configuring the time may result in a simulation that fails to interpret requests accurately.
+
+```ruby
+simulation_year=2022
+simulation_mounth=5
+simulation_day=18
+```
+
+
+```ruby
+start_time=6.25
+end_time=10.75
+```
