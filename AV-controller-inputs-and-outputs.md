@@ -83,3 +83,5 @@ Vehicle types are specified in the road network file, and a distinct vehicle typ
 ```ruby
 aimsun_veh_number=18373060
 ```
+
+The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh.json) JSON file ready to be utilized as input for AIMSUN RIDE.
