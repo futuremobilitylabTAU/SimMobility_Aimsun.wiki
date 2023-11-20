@@ -23,7 +23,7 @@ To accomplish this, we have developed essential system components that, once ind
 *  [Environmental model](Environmental-model)
 
 
-*  [AV controller inputs and outputs](Initiating-the-configuration-process)
+*  [AV controller inputs and outputs](AV controller inputs and outputs)
 
 *  [Data set](Data-set)
 
