@@ -65,16 +65,7 @@ outputs_folder=r'C:\Users\ASUS\Dropbox\Operating_Autonomous_Vehicles_in_Israel\S
 
 ```
 
-
-
-
-
-
-
-
-
-
-
+In a designated list, it is essential to specify the neighborhoods for which we intend to assemble the fleet based on the statistics provided in the table
 
 ```ruby
 ## Tel Aviv Mero -Area Towns
