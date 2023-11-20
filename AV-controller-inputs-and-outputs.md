@@ -21,10 +21,7 @@ It is crucial to accurately define the experiment's time parameters, including t
 simulation_year=2022
 simulation_mounth=5
 simulation_day=18
-```
 
-
-```ruby
 start_time=6.25
 end_time=10.75
 ```
