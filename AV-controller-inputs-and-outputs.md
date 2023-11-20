@@ -46,4 +46,4 @@ The outcome is a ['requst_not_interial_section_cord_sample.json'](https://github
 
 ## fleet generation
 
-The second script is tasked with generating a JSON file that captures the fleet's spatial distribution across the road network. For this assignment, the metropolis is segmented into neighborhoods, each with a predetermined number of fleet vehicles. In the context of the State of Israel, these neighborhoods correspond to local authorities in the Tel Aviv metropolitan area, including Petah Tikva, Ramat Gan, and, of course, Tel Aviv itself.
+The second [`veh_fleet.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh_fleet.py) script is tasked with generating a JSON file that captures the fleet's spatial distribution across the road network. For this assignment, the metropolis is segmented into neighborhoods, each with a predetermined number of fleet vehicles. In the context of the State of Israel, these neighborhoods correspond to local authorities in the Tel Aviv metropolitan area, including Petah Tikva, Ramat Gan, and, of course, Tel Aviv itself.
