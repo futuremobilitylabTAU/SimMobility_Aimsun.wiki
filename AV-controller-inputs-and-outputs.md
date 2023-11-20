@@ -28,3 +28,9 @@ simulation_day=18
 start_time=6.25 
 end_time=10.75
 ```
+We also need to specify the mode of mobility-on-demand service represented in the activity file, such as taxi or AMoD.
+
+```ruby
+das = das[das['stop_mode']=='Taxi']
+```
+
