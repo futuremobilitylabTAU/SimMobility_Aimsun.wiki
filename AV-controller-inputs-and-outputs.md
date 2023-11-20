@@ -4,8 +4,7 @@ The DRT TAXI operator relies on two central inputs: the vehicle fleet and the de
 
 [‏‏`requst_gen.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/%E2%80%8F%E2%80%8Frequst_gen.py) processes the Simmobility activities file along with a map correlating a list of coordinates from all roads in the model to traffic areas in the demand simulator. The script generates a JSON file, serving as the output for AIMSUN RIDE.
 
-To begin, it necessitates the file paths for both the activities file and the [‏‏`ket_cord_filterd_sample.csv‏‏`]
-(https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/ket_cord_filterd_sample.csv) coordinates map. Additionally, specify the destination where you wish to store the results.
+To begin, it necessitates the file paths for both the activities file and the [‏‏`ket_cord_filterd_sample.csv‏‏`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/ket_cord_filterd_sample.csv) coordinates map. Additionally, specify the destination where you wish to store the results.
 
 ```ruby
 path_das=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\activity_schedule\Das'
