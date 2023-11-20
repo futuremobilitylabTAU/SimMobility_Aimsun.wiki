@@ -33,4 +33,10 @@ We also need to specify the mode of mobility-on-demand service represented in th
 ```ruby
 das = das[das['stop_mode']=='Taxi']
 ```
+Additional filters can be incorporated based on research requirements; in our case, we filtered trips that either originate or terminate outside the simulation area.
+
+```ruby
+das = das[das['stop_zone'].isin([41,42,43])==False]
+das = das[das['prev_stop_zone'].isin([41,42,43])==False]
+```
 
