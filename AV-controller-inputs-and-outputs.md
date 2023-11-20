@@ -71,8 +71,7 @@ In a designated list, it is essential to specify the neighborhoods for which we 
 ## Tel Aviv Mero -Area Towns
 list_of_cities=["OR YEHUDA","AZOR","ELISHAMA","BE'ER YA'AQOV","BET DAGAN","BENE BERAQ","BENE ATAROT","BAT YAM","GIV'AT SHEMU'EL","GIV'ATAYIM",'GANNE TIQWA',"HOD HASHARON","HERZLIYYA","HOLON","YAGEL","YEHUD","KEFAR SAVA","LOD","MAGSHIMIM","MISHMAR HASHIV'A","NES ZIYYONA","PETAH TIQWA","QIRYAT ONO","QIRYAT EQRON","RISHON LEZIYYON","REHOVOT","RAMLA","RAMAT GAN","RAMAT HASHARON","RA'ANNANA","TEL AVIV - YAFO"]
 ```
-
-
+Each operator in the simulation is assigned a unique identifier, a numerical code, and an operator name, all of which need to be defined.
 ```ruby
 ### JSON  Data for Aimsun Ride simulator
 operator_id="c6b8efd5-0c03-438c-9a54-a81096a6bf97"
