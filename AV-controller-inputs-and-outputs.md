@@ -6,6 +6,8 @@ The DRT TAXI operator relies on two central inputs: the vehicle fleet and the de
 
 To begin, it necessitates the file paths for both the activities file and the [‏‏`ket_cord_filterd_sample.csv‏‏`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/ket_cord_filterd_sample.csv) coordinates map. Additionally, specify the destination where you wish to store the results.
 
+‏‏`ket_cord_filterd_sample.csv‏‏` comprises a list of coordinates on road sections, providing details about the road itself, the preceding and succeeding roads in the direction of flow, the city, and, crucially, the supernumber of the area in the demand simulator.
+
 ```ruby
 path_das=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\activity_schedule\Das'
 path_centroid_circle=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\section_coordination_by_taz\ket_cord_filterd.csv'
