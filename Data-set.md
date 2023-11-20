@@ -10,7 +10,7 @@ During this laboratory research, we compiled two demographic profiles for the Te
 
 <a href="https://doi.org/10.5281/zenodo.10142242"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10142242.svg" alt="DOI"></a>
 
-This database countain the activities conducted in the Tel Aviv metropolis on a typical day in 2017 and 2040 that formed from Simmobility simulation
+This database countain the activities conducted in the Tel Aviv metropolis on a typical day in 2017 and 2040 that formed from Simmobility simulation. The files originated from simulating 2017,2040 synthetic populations, incorporating additional attributes like land use and anticipated modes of travel. For a deeper understanding of the activity file, kindly refer to [Day activity schedule)](https://github.com/smart-fm/simmobility-prod/wiki/Day-activity-schedule)
 
 Daily Activity Schedule Tel Aviv 2017 
 
