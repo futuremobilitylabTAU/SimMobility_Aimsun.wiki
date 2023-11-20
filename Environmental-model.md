@@ -77,4 +77,4 @@ Additionally, you need to specify the number of intervals per run, as mentioned 
 ```ruby
 tp=19
 ```  
-
+The emissions model operates through a loop on a specific road segment at a given time. For each iteration, we provide the calculation function with data on the car count and road segment characteristics based on simulation results (e.g., density). The model categorizes the cars according to the national fleet distribution and use Boolean conditions to identify the appropriate column of emission factors. Feel free to customize these conditions within the function so you can also incorporate additional criteria beyond density to assess the traffic conditions on the road.
