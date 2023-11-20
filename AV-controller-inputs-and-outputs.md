@@ -48,11 +48,8 @@ The outcome is a ['requst_not_interial_section_cord_sample.json'](https://github
 
 The second [`veh_fleet.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh_fleet.py) script is tasked with generating a JSON file that captures the fleet's spatial distribution across the road network. For this assignment, the metropolis is segmented into neighborhoods, each with a predetermined number of fleet vehicles. In the context of the State of Israel, these neighborhoods correspond to local authorities in the Tel Aviv metropolitan area, including Petah Tikva, Ramat Gan, and, of course, Tel Aviv itself.
 
-The script assigns each vehicle to a specific neighborhoods within a designated demand area and further refines its placement to a specific road segment within that area. [`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv)
+The script assigns each vehicle to a specific neighborhoods within a designated demand area and further refines its placement to a specific road segment within that area. The [`taxi_statictic.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/taxi_statictic.csv) contains the count of vehicles in each neighborhood, and [`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv) serves as the key linking demand simulator area IDs to the respective neighborhoods. The `ket_cord_filterd_sample.csv` file is described as mentioned earlier.
 
-[`City_Key.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/City_Key.csv)
-
-[`taxi_statictic.csv`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/taxi_statictic.csv)
 
 
 ```ruby
