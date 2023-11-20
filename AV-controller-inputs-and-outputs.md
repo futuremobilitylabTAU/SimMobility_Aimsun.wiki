@@ -2,3 +2,7 @@ Aimsun Ride is a platform that integrates state-of-the-art researcher-driven des
 
 The DRT TAXI operator relies on two central inputs: the vehicle fleet and the demand for service trips. In the course of our laboratory research, we devised three primary scripts: one that translates the demand from Simobility into a JSON file suitable for integration into the simulator, another script that determines random locations on the network for a given number of fleet vehicles in each region, and a third script that analyzes the resulting data.
 
+[‏‏`requst_gen.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/%E2%80%8F%E2%80%8Frequst_gen.py)
+
+```ruby
+```
