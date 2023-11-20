@@ -45,3 +45,5 @@ das = das[das['prev_stop_zone'].isin([41,42,43])==False]
 The outcome is a ['requst_not_interial_section_cord_sample.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/requst_not_interial_section_cord_sample.json) JSON file ready to be utilized as input for AIMSUN RIDE.
 
 ## fleet generation
+
+The second script is tasked with generating a JSON file that captures the fleet's spatial distribution across the road network. For this assignment, the metropolis is segmented into neighborhoods, each with a predetermined number of fleet vehicles. In the context of the State of Israel, these neighborhoods correspond to local authorities in the Tel Aviv metropolitan area, including Petah Tikva, Ramat Gan, and, of course, Tel Aviv itself.
