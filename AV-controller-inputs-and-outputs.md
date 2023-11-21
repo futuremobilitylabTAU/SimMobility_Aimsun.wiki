@@ -17,7 +17,7 @@ path_centroid_circle=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anly
 ## Save the result
 outputs_folder=r'C:\Users\ASUS\Desktop\Thesis_AMOD\assets\cluster_and_anlysis\amod_schedule\requst.json'
 ```
-It is crucial to accurately define the experiment's time parameters, including the date and time, within the AIMUN NEXT script. The AIMSUN RIDE processes all requests based on their assigned travel times in the simulation. Any error in configuring the time may result in a simulation that fails to interpret requests accurately.
+It is crucial to accurately define the experiment's time parameters, including the date and time, within the `AIMUN NEXT` script. The `AIMSUN RIDE` processes all requests based on their assigned travel times in the simulation. Any error in configuring the time may result in a simulation that fails to interpret requests accurately.
 
 The time interval from 6:00 to 6:30 is denoted as "6.25" in the activity file, while the subsequent interval from 6:30 to 7:00 is represented as "6.75," and so forth.
 
