@@ -85,3 +85,21 @@ aimsun_veh_number=18373060
 ```
 
 The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh.json) JSON file ready to be utilized as input for AIMSUN RIDE.
+
+## Output
+
+The simulation outcomes are stored in a JSON file, documenting every service trip and interactions with the operator's service.
+
+###save location
+geojson_req=r'C:\Users\ASUS\Desktop\gabi_to_req_full.json'
+geojson_dest=r'C:\Users\ASUS\Desktop\gabi_to_dest_full.json'
+req=r'C:\Users\ASUS\Desktop\req_full.csv'
+trips_to_dest=r'C:\Users\ASUS\Desktop\trips_to_dest_full.csv'
+trips_to_req=r'C:\Users\ASUS\Desktop\trips_to_req_full.csv'
+stat1=r'C:\Users\ASUS\Desktop\stat_full.csv'
+all_veh_events=r'C:\Users\ASUS\Desktop\veh_event.csv'
+
+
+
+
+
