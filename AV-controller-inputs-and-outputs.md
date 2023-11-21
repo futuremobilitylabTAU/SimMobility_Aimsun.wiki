@@ -88,7 +88,7 @@ The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobilit
 
 ## Output
 
-The simulation outcomes are stored in a JSON file, documenting every service trip and interactions with the operator's service.
+The simulation outcomes are stored in a JSON file, documenting every service trip and interactions with the operator's service. The script is designed to analyze results, convert them into CSV format, generate a comprehensive statistics table, and create a GEOJSON map layer compatible with GIS software like QGIS.
 
 ```ruby
 #%% Tables Making from-Json
