@@ -1,10 +1,10 @@
 Aimsun Ride is a platform that integrates state-of-the-art researcher-driven design, incorporating and enhancing these innovations within the Aimsun Next road simulation. This allows transportation researchers to analyze the impact of Mobility on Demand services on various factors, including energy consumption and supply-demand balance. The key operator within the customizable edit set is DRT-Taxi, which employs a simple proximity-based vehicle assignment strategy. This involves selecting the closest vehicle in terms of travel time to efficiently fulfill a DRT request's pick-up location. Explore further at [Aimsun Ride Research Program](https://www.aimsun.com/aimsun-ride-research-program/)
 
-The DRT TAXI operator relies on two central inputs: the vehicle fleet and the demand for service trips. In the course of our laboratory research, we devised three primary scripts: one that translates the demand from Simobility into a JSON file suitable for integration into the simulator, another script that determines random locations on the network for a given number of fleet vehicles in each region, and a third script that analyzes the resulting data.
+The DRT TAXI operator relies on two central inputs: the vehicle fleet and the demand for service trips. In the course of our laboratory research, we devised three primary scripts: one that translates the demand from Simobility into a `JSON` file suitable for integration into the simulator, another script that determines random locations on the network for a given number of fleet vehicles in each region, and a third script that analyzes the resulting data.
 
 ## request generation
 
-[‏‏`requst_gen.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/%E2%80%8F%E2%80%8Frequst_gen.py) processes the Simmobility activities file along with a map correlating a list of coordinates from all roads in the model to traffic areas in the demand simulator. The script generates a JSON file, serving as the output for AIMSUN RIDE.
+[‏‏`requst_gen.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/%E2%80%8F%E2%80%8Frequst_gen.py) processes the Simmobility activities file along with a map correlating a list of coordinates from all roads in the model to traffic areas in the demand simulator. The script generates a `JSON` file, serving as the output for `AIMSUN RIDE`.
 
 To begin, it necessitates the file paths for both the activities file and the [‏‏`ket_cord_filterd_sample.csv‏‏`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/ket_cord_filterd_sample.csv) coordinates map. Additionally, specify the destination where you wish to store the results.
 
@@ -88,7 +88,7 @@ The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobilit
 
 ## Output
 
-The simulation outcomes are stored in a `JSON` file, documenting every service trip and interactions with the operator's service. The script is designed to analyze results, convert them into CSV format, generate a comprehensive statistics table, and create a `GEOJSON` map layer compatible with GIS software like `QGIS`. In this file, it is essential to specify the file paths for the simulation's data file and designate the locations where the results will be saved.
+The simulation outcomes are stored in a `JSON` file, documenting every service trip and interactions with the operator's service. The script is designed to analyze results, convert them into `CSV` format, generate a comprehensive statistics table, and create a `GEOJSON` map layer compatible with GIS software like `QGIS`. In this file, it is essential to specify the file paths for the simulation's data file and designate the locations where the results will be saved.
 
 ```ruby
 #%% Tables Making from-Json
