@@ -84,11 +84,11 @@ Vehicle types are specified in the road network file, and a distinct vehicle typ
 aimsun_veh_number=18373060
 ```
 
-The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh.json) JSON file ready to be utilized as input for AIMSUN RIDE.
+The outcome is a ['veh.json'](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/DRT-Taxi%20inputs%20and%20outputs/veh.json) JSON file ready to be utilized as input for `AIMSUN RIDE`.
 
 ## Output
 
-The simulation outcomes are stored in a JSON file, documenting every service trip and interactions with the operator's service. The script is designed to analyze results, convert them into CSV format, generate a comprehensive statistics table, and create a GEOJSON map layer compatible with GIS software like QGIS. In this file, it is essential to specify the file paths for the simulation's data file and designate the locations where the results will be saved.
+The simulation outcomes are stored in a `JSON` file, documenting every service trip and interactions with the operator's service. The script is designed to analyze results, convert them into CSV format, generate a comprehensive statistics table, and create a `GEOJSON` map layer compatible with GIS software like `QGIS`. In this file, it is essential to specify the file paths for the simulation's data file and designate the locations where the results will be saved.
 
 ```ruby
 #%% Tables Making from-Json
