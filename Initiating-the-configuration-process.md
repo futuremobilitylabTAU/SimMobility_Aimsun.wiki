@@ -59,9 +59,10 @@ In Ubuntu he `mkdir -p` command is used to create a directory (folder) and its p
  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Demand &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/"$i"/Supply &&  mkdir -p /home/yedidya/Dropbox/Operating_Autonomous_Vehicles_in_Israel/Rebalance/Full_Rebalance/temp
 ```
 
-<img src="[https://ik.imagekit.io/ikmedia/women-dress-2.jpg](https://imgbb.com/"><img src="https://i.ibb.co/sttBWz6/3.png)" 
+<img src="https://static.wixstatic.com/media/ada21e_21bea7a4a8e44df683034b1318af7e27~mv2.png" 
      width="450" 
      height="300" />
+
 
 We proceed by copying the simulator folder results to the demand folder of the current iteration using the `cp` command. To analyze expenditures, we've developed a [`simo_outputs.py`](https://github.com/futuremobilitylabTAU/SimMobility_Aimsun/blob/main/Scripts/simo_outputs.py) script  that categorizes activities based on the distinct models defining `preday` simulation (refer to the [link](https://github.com/smart-fm/simmobility-prod/wiki/PreDay)). The resulting information is stored as `CSV` files in the demand folder. However, for the script to function correctly, it's essential to adjust the paths for the input and output files within the script.
   
