@@ -12,7 +12,9 @@ The integration of the two simulators is crucial to achieving equilibrium betwee
 
 To accomplish this, we have developed essential system components that, once individually prepared, can be seamlessly executed together in a loop within the Ubuntu terminal. 
 
-<a href="https://ibb.co/3YhD8kf"><img src="https://i.ibb.co/mFzLYSv/Screenshot-2023-11-15-155924.png" alt="Screenshot-2023-11-15-155924" border="0"></a>
+<a href="https://ibb.co/3YhD8kf">
+  <img src="https://static.wixstatic.com/media/ada21e_d9b17a7e41f545169b332c12d395298a~mv2.png" alt="Screenshot-2023-11-15-155924" border="0">
+</a>
 
 (commends order on ubuntu terminal loop)
 
